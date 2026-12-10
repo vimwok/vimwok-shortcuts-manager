@@ -115,7 +115,7 @@ function M.apply(entries, overrides, defaults)
             if item.uk then item.uk = ("%s (конфлікт клавіш: %s)"):format(item.uk, blocked) end
         end
         if #modes == 0 then
-            item[1] = "—"
+            item[1] = "-"
             item.unbound = true
         else
             item[4] = modes

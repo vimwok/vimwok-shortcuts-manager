@@ -1,10 +1,10 @@
-# Shortcuts manager for Neovim
+# vimwok-shortcuts-manager
 
 The manager registers key bindings from a profile and reports the effective bindings for its command palette and reference. Entries supply a key, a callback or command, an English description, optional modes and optional `uk` and `id` fields. A stable action ID allows a string override for the key or `false` to omit the key.
 
 Call `require("nvim_shortcuts_manager").apply(entries, overrides)` to register the mappings. Its result includes entries whose keys were skipped because of conflicts. The Ukrainian layout is available through `require("nvim_shortcuts_manager.langmap").setup("mac")` or `setup("windows")`.
 
-The floating keyboard reference uses the modal layout from nvim-editor-core.
+The floating keyboard reference uses the modal layout from vimwok-editor-core.
 
 <!-- package-keys -->
 ## Developer profile shortcuts
